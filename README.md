@@ -8,6 +8,9 @@
   <a href="https://linkedin.com/in/vipinyadav0">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
+  <a href="https://x.com/heyvipin_">
+    <img alt="X @heyvipin_" src="https://img.shields.io/badge/X-%40heyvipin__-111111?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
   <a href="mailto:vipiny.pro@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -15,18 +18,21 @@
 
 ---
 
-### Building systems that get difficult work done
+### Rune
 
-At **Optym**, I architect and deliver AI-agent platforms and enterprise products across frontend, backend, and cloud infrastructure. My focus is turning complex engineering problems into reliable systems that teams can ship, operate, and scale.
+At **Optym**, I designed **Rune**, an autonomous coding platform that turns engineering issues into pull requests ready for review across repositories. My work on production AI systems covers how agents coordinate, how code runs in isolation, and how teams track quality and cost.
 
-### Selected Impact
+### Public projects
 
-- Architected **Rune**, an autonomous coding-agent platform that transforms engineering issues into review-ready pull requests across repositories
-- Built production AI workflows spanning agent orchestration, isolated execution, observability, evaluation, and cost governance
-- Architected large-scale React applications and reusable frontend foundations for complex enterprise products
-- Engineered high-performance WebGL visualizations for dense, interactive datasets
-- Redesigned React, SignalR, and .NET workflows to deliver near-instant real-time experiences
-- Lead architecture reviews, establish engineering standards, and mentor engineers across teams
+- **[ChaosMap](https://github.com/vip529/chaosmap)** traces how a failure spreads through a codebase and shows the file and line behind each step.
+- **[Unspoiled](https://github.com/vip529/unspoiled)** answers questions about characters and clues using only the pages you’ve read.
+
+### Enterprise engineering
+
+- Designed reusable React foundations for large enterprise applications.
+- Built interactive WebGL visualizations for dense datasets.
+- Redesigned React, SignalR, and .NET workflows to deliver near-instant updates.
+- I lead architecture reviews, set engineering standards, and mentor engineers across teams.
 
 ### Technology
 
@@ -42,13 +48,3 @@ At **Optym**, I architect and deliver AI-agent platforms and enterprise products
 </p>
 
 **Also working with:** OpenHands · Coding Agents · Context Engineering · LLM Routing · LiteLLM · Module Federation · WebGL · MUI · SignalR · AKS · KEDA
-
-### Current Focus
-
-Building production-grade coding agents, secure execution environments, AI observability and evaluation, cost-aware LLM platforms, and scalable developer tooling.
-
----
-
-<p align="center">
-  <i>Interested in ambitious engineering problems where architecture, product thinking, and execution all matter.</i>
-</p>
